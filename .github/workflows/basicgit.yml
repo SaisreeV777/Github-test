@@ -1,0 +1,9 @@
+name: Basic GA
+on: push
+jobs:
+  run-on-push:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Run on push
+        run: echo "this is new basic GA!"
+  
